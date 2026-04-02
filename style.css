@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a0a3d;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: white;
+}
+
+.container {
+  background-color: #2d1b69;
+  border-radius: 20px;
+  padding: 40px 50px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 0 30px rgba(100, 50, 255, 0.4);
+}
+
+h1 {
+  font-size: 22px;
+  color: #f0c040;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+p.subtitle {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.display {
+  font-size: 52px;
+  font-weight: bold;
+  color: white;
+  background-color: #1a0a3d;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  letter-spacing: 3px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+#startBtn {
+  background-color: #4caf50;
+  color: white;
+}
+
+#pauseBtn {
+  background-color: #f0c040;
+  color: #1a0a3d;
+}
+
+#resetBtn {
+  background-color: #e53935;
+  color: white;
+}
+
+#lapBtn {
+  background-color: #3a9fd8;
+  color: white;
+}
+
+.laps-title {
+  font-size: 16px;
+  color: #f0c040;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+#lapList {
+  list-style: none;
+  max-height: 180px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+#lapList li {
+  background-color: #1a0a3d;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #ccc;
+  display: flex;
+  justify-content: space-between;
+}
+
+#lapList li span.lap-label {
+  color: #3a9fd8;
+  font-weight: bold;
+}
