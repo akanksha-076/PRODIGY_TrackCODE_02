@@ -3,6 +3,7 @@ let milliseconds = 0;
 let lapCount = 0;
 let running = false;
 
+
 function updateDisplay() {
     let totalSeconds = Math.floor(milliseconds / 100);
     let mins = Math.floor(totalSeconds / 60);
